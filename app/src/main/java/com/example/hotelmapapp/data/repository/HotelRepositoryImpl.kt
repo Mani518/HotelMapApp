@@ -10,6 +10,7 @@ class HotelRepositoryImpl(
 
     override suspend fun getHotels(): List<Hotel> {
         val resp = apiService.fetchHotels()
+
         if (!resp.isSuccessful) throw Exception("API Error: ${resp.code()}")
         val body = resp.body() ?: throw Exception("Empty body")
         return body.hotels.map { dto ->
