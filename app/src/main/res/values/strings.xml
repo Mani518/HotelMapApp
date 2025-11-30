@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">HotelMapApp</string>
+    <string name="google_maps_api_key">AIzaSyDCeK8-thdNeqHXI1KemVdxq0WIJ4l8Obs</string>
+</resources>
